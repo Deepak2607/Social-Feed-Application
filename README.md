@@ -1,4 +1,4 @@
-# Foo-rum Social Feed App
+# Social Feed App
 
 A modern social feed application built with React, TypeScript, and TailwindCSS.
 
@@ -37,6 +37,14 @@ A modern social feed application built with React, TypeScript, and TailwindCSS.
 - Authenticated users have full access to all features
 - Like functionality increments count for authenticated users
 - Comment/Share interactions are handled silently
+
+## 🎯 Key Implementation Details
+
+- **Unified Auth Component**: Same component for modal and dedicated pages
+- **Smart Interaction Handling**: Auth checks before any user action
+- **Real-time Updates**: Like counts update immediately
+- **Silent Features**: Unimplemented functionality handled gracefully
+- **Responsive Design**: Works perfectly on all devices
 
 ## 🏗️ Project Structure
 
@@ -80,14 +88,6 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## 🎯 Key Implementation Details
-
-- **Unified Auth Component**: Same component for modal and dedicated pages
-- **Smart Interaction Handling**: Auth checks before any user action
-- **Real-time Updates**: Like counts update immediately
-- **Silent Features**: Unimplemented functionality handled gracefully
-- **Responsive Design**: Works perfectly on all devices
 
 ## 🚀 Deployment
 
